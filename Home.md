@@ -10,13 +10,13 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 - Main app based on Thunkable from the user end 
 - Our app link on Thunkable is here : 
 
-## Screenshots of frontend block code : 
+### Screenshots of frontend block code : 
 
 # Backend Documentation : 
 
-## API and cloud function Overview : 
+### API and cloud function Overview : 
 
-## Database Schema : 
+### Database Schema : 
 
-## Screenshots of cloud function: 
+### Screenshots of cloud function: 
 
