@@ -51,6 +51,9 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
     - Thunkable securely stores extracted information withing Firebase RTDB.
 
 ### Screenshots of frontend Sign in block code : 
+<img src="https://github.com/GrantHouch/Group123/blob/main/images/SigninFront.png" alt="Signin Front Image" width="300"/>
+<img src="https://github.com/GrantHouch/Group123/blob/main/images/InnerSignin.png" alt="Inner Signin Image" width="300"/>
+
 
 ![](https://github.com/GrantHouch/Group123/blob/main/images/Thunkable%20Blok%20Two%20.png)
 
