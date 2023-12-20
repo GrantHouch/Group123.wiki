@@ -5,7 +5,7 @@
 Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all in one schedule application designed to streamline your scheduling needs. Below, you'll find information on installation, features, usage instructions, and how to contribute to the project.
 
 
-# Explanation on how the app works and diagrams : 
+# Full Stack diagram: 
 ![](https://github.com/GrantHouch/Group123/blob/main/images/Untitled-2023-12-19-2308.png)
 
 
