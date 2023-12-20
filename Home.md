@@ -81,7 +81,7 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 ![](https://github.com/GrantHouch/Group123/blob/main/images/CalendarBlock.png)
 1. **Thunkable Web Viewer Connection:**
     - The block code is integrated into a Thunkable app with a web viewer component.
-    - The web viewer connects to a specific website that provides an ICS file containing calendar data.
+    - The web viewer connects to a specific website that converts a ics token to a user friendly Calendar UI.
 
 2. **ICS File Conversion:**
     - The Thunkable app fetches the ICS file from the connected website.
