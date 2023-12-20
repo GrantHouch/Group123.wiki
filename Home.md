@@ -96,6 +96,26 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 ![](https://github.com/GrantHouch/Group123/blob/main/images/Services%20Screen.png)
 
 
+1. **Campus Map Viewer:**
+   - The first web viewer is designed to showcase the campus map.
+   - It loads a URI associated with the campus map, allowing users to navigate and explore different locations on the campus.
+
+2. **Shuttle Tracker Viewer:**
+   - The second web viewer is dedicated to the shuttle tracker.
+   - It loads a URI that provides real-time information on the location and status of campus shuttles.
+
+3. **Academic Calendar Viewer:**
+   - The third web viewer focuses on the academic calendar.
+   - It loads a URI containing details about important academic dates, such as semester start and end dates, holidays, and exam periods.
+
+4. **Dining Hall Schedules Viewer:**
+   - The fourth web viewer is tailored for dining hall schedules.
+   - It loads a URI that displays information about dining hall operating hours, menu updates, and special events.
+
+5. **Additional Web Viewer (not specified in the original description):**
+   - The fifth web viewer is not explicitly mentioned in the provided information. If there's an additional service, it follows a similar pattern of loading a URI to provide specific information.
+
+
 # Backend Documentation : 
 
 ### API and cloud function Overview : 
