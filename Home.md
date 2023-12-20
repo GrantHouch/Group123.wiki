@@ -76,7 +76,19 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 ### Calender Screen Block Code:
 <img src="https://github.com/GrantHouch/Group123/blob/main/images/Phone%201%20screen%202.png" alt="Phone Screen 2 Image" width="300"/>
 
-<img src="https://github.com/GrantHouch/Group123/blob/main/images/Tabet%201%20Screen%203.png" alt="Tablet Screen 3 Image" height = 300 width="600"/>
+<img src="https://github.com/GrantHouch/Group123/blob/main/images/Tabet%201%20Screen%203.png" alt="Tablet Screen 3 Image" width="600"/>
+![](https://github.com/GrantHouch/Group123/blob/main/images/CalendarBlock.png)
+1. **Thunkable Web Viewer Connection:**
+    - The block code is integrated into a Thunkable app with a web viewer component.
+    - The web viewer connects to a specific website that provides an ICS file containing calendar data.
+
+2. **ICS File Conversion:**
+    - The Thunkable app fetches the ICS file from the connected website.
+    - The block code includes logic to parse and convert the raw ICS file data into a more user-friendly format.
+
+3. **User-Friendly UI Display:**
+    - The converted data is presented in a user interface (UI) within the Thunkable app.
+    - The UI showcases assignment deadlines, exam deadlines, and TA office hour meetings in a clear and organized manner.
 
 # Backend Documentation : 
 
