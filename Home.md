@@ -74,7 +74,9 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
     - Otherwise, an error message may be displayed, prompting the user to check their credentials.
 
 ### Calender Screen Block Code:
+<img src="https://github.com/GrantHouch/Group123/blob/main/images/Phone%201%20screen%202.png" alt="Phone Screen 2 Image" width="300"/>
 
+<img src="https://github.com/GrantHouch/Group123/blob/main/images/Tabet%201%20Screen%203.png" alt="Tablet Screen 3 Image" width="300"/>
 
 # Backend Documentation : 
 
