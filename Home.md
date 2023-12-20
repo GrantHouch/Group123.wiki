@@ -18,6 +18,7 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 
 - Our app link on Thunkable is here : https://x.thunkable.com/projects/6571e332785ed6734eda7a88/03f1d70c-dddc-4815-852b-69bf03bdc300/designer
 ### Screenshots of frontend First time setup block code : 
+![](https://github.com/GrantHouch/Group123/blob/main/images/First%20Time%20Setup.png)
 
 ![](https://github.com/GrantHouch/Group123/blob/main/images/Thunkable%20Blocks.png)
 
