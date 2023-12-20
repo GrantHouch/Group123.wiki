@@ -112,8 +112,7 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
    - The fourth web viewer is tailored for dining hall schedules.
    - It loads a URI that displays information about dining hall operating hours, menu updates, and special events.
 
-5. **Additional Web Viewer (not specified in the original description):**
-   - The fifth web viewer is not explicitly mentioned in the provided information. If there's an additional service, it follows a similar pattern of loading a URI to provide specific information.
+
 
 
 # Backend Documentation : 
