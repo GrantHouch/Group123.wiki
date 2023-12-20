@@ -6,7 +6,7 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 
 
 # Explanation on how the app works and diagrams : 
-
+![](https://github.com/GrantHouch/Group123/blob/main/images/Untitled-2023-12-19-2308.png)
 
 
 
