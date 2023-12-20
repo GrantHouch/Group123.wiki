@@ -17,7 +17,6 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 
 
 - Our app link on Thunkable is here : https://x.thunkable.com/projects/6571e332785ed6734eda7a88/03f1d70c-dddc-4815-852b-69bf03bdc300/designer
-
 ### Screenshots of frontend First time setup block code : 
 
 ![](https://github.com/GrantHouch/Group123/blob/main/images/Thunkable%20Blocks.png)
@@ -49,10 +48,25 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 
 ### Screenshots of frontend Sign in block code : 
 
+![](https://github.com/GrantHouch/Group123/blob/main/images/Thunkable%20Blok%20Two%20.png)
 
+1. **Retrieve Stored Credentials:**
+    - Upon accessing the sign-in screen, Thunkable fetches stored Brightspace credentials from Firebase.
+    - The credentials are stored securely, associating each user with their email, password, and calendar token.
 
+2. **User Input Handling:**
+    - User enters their Brightspace email and password in the sign-in form.
+    - Thunkable uses cloud variables (`email` and `password`) to capture and store the entered details.
 
+3. **Verification and Calendar Token Check:**
+    - Thunkable checks if the entered user details are verified.
+    - Additionally, it verifies if a calendar token is associated with the user's credentials.
 
+4. **Navigation to Calendar Screen:**
+    - If both verification and calendar token conditions are true, Thunkable navigates the user to the first screen, which is the calendar screen.
+    - Otherwise, an error message may be displayed, prompting the user to check their credentials.
+
+### Calender Screen Block Code:
 
 
 # Backend Documentation : 
