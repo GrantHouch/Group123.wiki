@@ -118,10 +118,15 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 
 # Backend Documentation : 
 
-### API and cloud function Overview : 
-
+### Webscraper and cloud function Overview : 
+This documentation provides an overview of the webscraper and cloud function used to retrieve a user's calendar token after they provide their Brightspace credentials. The backend is implemented using Flask and includes a Playwright script in Python.
 
 ### Screenshots of cloud function: 
+![](https://github.com/GrantHouch/Group123/blob/main/images/BackendDocument1.png)
+- Basic Flask app setup for a web application.
+- Imports necessary modules, including Flask and Playwright for asynchronous operations.
+- Initializes a Flask app and a global variable, `duo_code`.
+- Defines a route (`/`) that renders the 'index.html' template when accessed which will be used as a webviewer in thunkable.
 
 
 
