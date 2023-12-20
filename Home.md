@@ -34,21 +34,21 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
     - Displays sign-up page with Brightspace form.
 
 3. **Backend Connection:**
-    - Web viewer's code connects to Brightspace via Python webscraper.
+    - Web viewer's code connects to Brightspace via Python Flask webscraper.
 
 4. **User Inputs Credentials:**
     - Enters Brightspace username and password.
 
 5. **Python Script Communication:**
     - Webviewer extracts data from brightspace and sends message to thunkable 
-    - Thunkable block code filters and processes messages from Webviewer pythong script.
+    - Thunkable webviewer receives message from Flask website then filters and processes messages and extracts relevant data.
 
 6. **Filtering Output:**
     - Extracts calendar token, email, and password.
     - Removes unnecessary characters.
 
 7. **Storage of Credentials:**
-    - Thunkable securely stores extracted information withing Firebase RTDB.
+    - Thunkable securely stores extracted information within Firebase RTDB.
 
 ### Screenshots of frontend Sign in block code : 
 <img src="https://github.com/GrantHouch/Group123/blob/main/images/SigninFront.png" alt="Signin Front Image" width="300"/>
