@@ -77,6 +77,7 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 <img src="https://github.com/GrantHouch/Group123/blob/main/images/Phone%201%20screen%202.png" alt="Phone Screen 2 Image" width="300"/>
 
 <img src="https://github.com/GrantHouch/Group123/blob/main/images/Tabet%201%20Screen%203.png" alt="Tablet Screen 3 Image" width="600"/>
+
 ![](https://github.com/GrantHouch/Group123/blob/main/images/CalendarBlock.png)
 1. **Thunkable Web Viewer Connection:**
     - The block code is integrated into a Thunkable app with a web viewer component.
