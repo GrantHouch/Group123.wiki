@@ -128,6 +128,25 @@ This documentation provides an overview of the webscraper and cloud function use
 - Initializes a Flask app and a global variable, `duo_code`.
 - Defines a route (`/`) that renders the 'index.html' template when accessed which will be used as a webviewer in thunkable.
 
+![](https://github.com/GrantHouch/Group123/blob/main/images/BackendDocument2.png)
+- **Endpoint:** `/run_script`
+- **Method:** POST
+- **Description:** Handles a POST request with JSON data.
+- Retrieves username, password, and authentication method from the request JSON.
+- Checks if the authentication method is 'duoCodeMobile' or 'duoPush'.
+- Calls the asynchronous function `run_playwright_script` if the authentication method is supported.
+- If an unsupported authentication method is provided, returns a message indicating that.
+- Returns a JSON response with the output of the Playwright script or an error message.
+
+![](https://github.com/GrantHouch/Group123/blob/main/images/BackendDocument3.png)
+- **Endpoint:** `/send_duo_code`
+- **Method:** POST
+- **Description:** Handles a POST request with JSON data.
+- Retrieves Duo code from the request JSON and assigns it to the global variable `duo_code`.
+- Prints the received Duo code to the console.
+- Returns the Duo code as a string in the response.
+
+
 
 
 ### Database Schema : 
