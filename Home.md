@@ -146,7 +146,27 @@ This documentation provides an overview of the webscraper and cloud function use
 - Prints the received Duo code to the console.
 - Returns the Duo code as a string in the response.
 
+![](https://github.com/GrantHouch/Group123/blob/main/images/Backend%20Document%204.png)
+- **Function Name:** `run_playwright_script(username, password, auth_method)`
+- **Parameters:**
+  - `username`: Brightspace username
+  - `password`: Brightspace password
+  - `auth_method`: Authentication method ('duoCodeMobile' or 'duoPush')
 
+- **Functionality:**
+  - Initializes variables `link_text` and `auth`.
+  - Sets up Playwright, launches a headless Chromium browser, and creates a new page.
+  - Navigates to 'https://brightspace.uri.edu'.
+  - Automates Brightspace login using the provided username and password.
+  - For 'duoCodeMobile', clicks the 'Send a passcode' button and completes Duo authentication.
+  - For 'duoPush', directly clicks the 'Yes' button for Duo authentication.
+  - Waits until the page URL matches 'https://brightspace.uri.edu/d2l/home'.
+  - Captures authentication information using Playwright's context storage state.
+  - Navigates to the 'Calendar' link in the navigation and subscribes to the calendar.
+  - Waits for the calendar iframe to load and extracts link text from a specific element.
+
+- **Return:**
+  - Returns a tuple containing `link_text`, `username`, `password`, and `auth`.
 
 
 ### Database Schema : 
