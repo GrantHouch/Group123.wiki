@@ -73,7 +73,7 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
     - If both verification and calendar token conditions are true, Thunkable navigates the user to the first screen, which is the calendar screen.
     - Otherwise, an error message may be displayed, prompting the user to check their credentials.
 
-### Calender Screen Block Code:
+### Calender Screen:
 <img src="https://github.com/GrantHouch/Group123/blob/main/images/Phone%201%20screen%202.png" alt="Phone Screen 2 Image" width="300"/>
 
 <img src="https://github.com/GrantHouch/Group123/blob/main/images/Tabet%201%20Screen%203.png" alt="Tablet Screen 3 Image" width="600"/>
@@ -90,6 +90,11 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 3. **User-Friendly UI Display:**
     - The converted data is presented in a user interface (UI) within the Thunkable app.
     - The UI showcases assignment deadlines, exam deadlines, and TA office hour meetings in a clear and organized manner.
+
+### Services Screen:
+![](https://github.com/GrantHouch/Group123/blob/main/images/Services.png)
+![](https://github.com/GrantHouch/Group123/blob/main/images/Services%20Screen.png)
+
 
 # Backend Documentation : 
 
