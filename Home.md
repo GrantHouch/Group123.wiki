@@ -1,6 +1,7 @@
 
 # SmartSchedule - All-in-One Calendar App
-![](https://github.com/GrantHouch/Group123/blob/main/images/Calender_Logo_Refined.png | width = 200)
+<img src="https://github.com/GrantHouch/Group123/blob/main/images/Calender_Logo_Refined.png" alt="Calendar Logo" width="200"/>
+
 Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all in one schedule application designed to streamline your scheduling needs. Below, you'll find information on installation, features, usage instructions, and how to contribute to the project.
 
 
