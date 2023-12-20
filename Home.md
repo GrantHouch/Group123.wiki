@@ -19,6 +19,8 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 - Our app link on Thunkable is here : https://x.thunkable.com/projects/6571e332785ed6734eda7a88/03f1d70c-dddc-4815-852b-69bf03bdc300/designer
 ### Screenshots of frontend First time setup block code : 
 <img src="https://github.com/GrantHouch/Group123/blob/main/images/First%20Time%20Setup.png" alt="First Time Setup Image" width="300"/>
+<img src="https://github.com/GrantHouch/Group123/blob/main/images/innerFirstTimeSetup.png" alt="Inner First Time Setup Image" width="300"/>
+
 
 
 ![](https://github.com/GrantHouch/Group123/blob/main/images/Thunkable%20Blocks.png)
@@ -75,65 +77,13 @@ Welcome to the SmartSchedule GitHub Wiki! SmartSchedule is a comprehensive all i
 
 ### API and cloud function Overview : 
 
-### Database Schema : 
-{
-  "$schema": "http://json-schema.org/draft-07/schema#",
-  "type": "object",
-  "properties": {
-    "eUZWUbjd1pfEbxVlazMkrPoGOSM2": {
-      "type": "object",
-      "properties": {
-        "Token": {
-          "type": "string",
-          "format": "uri"
-        },
-        "Verification": {
-          "type": "boolean"
-        }
-      },
-      "required": ["Token", "Verification"]
-    },
-    "t9itgAyhr5UV273o2WsB8NFb5dh2": {
-      "type": "object",
-      "properties": {
-        "Token": {
-          "type": "string",
-          "format": "uri"
-        },
-        "Verification": {
-          "type": "boolean"
-        }
-      },
-      "required": ["Token", "Verification"]
-    },
-    "yARI5BfdT6ZMMMdyzyIBWGdaK983": {
-      "type": "object",
-      "properties": {
-        "Token": {
-          "type": "string",
-          "format": "uri"
-        },
-        "Verification": {
-          "type": "boolean"
-        }
-      },
-      "required": ["Token", "Verification"]
-    },
-    "zHFyYQYRj5gRd9UTLZkNpMf8eon1": {
-      "type": "object",
-      "properties": {
-        "Token": {
-          "type": "string",
-          "format": "uri"
-        },
-        "Verification": {
-          "type": "boolean"
-        }
-      },
-      "required": ["Token", "Verification"]
-    }
-  }
-}
 
 ### Screenshots of cloud function: 
+
+
+
+### Database Schema : 
+![](https://github.com/GrantHouch/Group123/blob/main/images/Database%20Schema.png)
+
+
 
